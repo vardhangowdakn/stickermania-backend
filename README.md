@@ -1,0 +1,1 @@
+# stickermania-backend
